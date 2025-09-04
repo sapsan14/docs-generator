@@ -7,9 +7,14 @@ Generate developer-grade Markdown documentation from any GitHub repository URL u
 Prereqs: Python 3.10+ recommended
 
 ```bash
-cd /Users/subhamgoyal/Code/ai-agent
+cd ./docs-generator
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
+
+# In WSL try this
+# python3 -m venv ~/myenv
+# source ~/myenv/bin/activate
+# pip install -r requirements.txt
 
 # Set API keys
 export GEMINI_API_KEY=your_key_here    # or GOOGLE_API_KEY
