@@ -1,2 +1,25 @@
 .history
 .venv/
+
+# Local agent/build/cache artifacts
+.claude/worktrees/
+.claude/scheduled_tasks.lock
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.next/
+out/
+dist/
+build/
+tmp/
+*.log
+*.db
+*.sqlite
+*.sqlite3
+*:Zone.Identifier
+node_modules/
+.pnpm-store/
+.astro/
+.DS_Store
